@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ติดต่อ | เที่ยวไปด้วยกัน</title>
+    <meta
+      name="description"
+      content="ติดต่อมินท์จากบล็อก เที่ยวไปด้วยกัน — ร่วมงาน สอบถาม หรือแค่แวะมาทักกัน"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&family=Noto+Sans+Thai:wght@300;400;500;600&family=Noto+Serif+Thai:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="contact-page">
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+          <span class="logo-plane">✈</span>
+          <span>เที่ยวไปด้วยกัน</span>
+        </a>
+        <div class="nav-menu" id="navMenu">
+          <a href="index.html" class="nav-link">หน้าแรก</a>
+          <a href="blog.html" class="nav-link">บล็อก</a>
+          <a href="about.html" class="nav-link">เกี่ยวกับ</a>
+          <a href="contact.html" class="nav-link active">ติดต่อ</a>
+        </div>
+        <div class="nav-actions">
+          <div class="search-bar">
+            <input
+              type="text"
+              placeholder="ค้นหา..."
+              class="search-input"
+              aria-label="ค้นหา"
+            />
+            <button class="search-btn" aria-label="ค้นหา">
+              <i class="fas fa-search"></i>
+            </button>
+          </div>
+          <div class="nav-social">
+            <a href="#" class="nav-social-link" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="nav-social-link" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="nav-social-link" aria-label="YouTube"
+              ><i class="fab fa-youtube"></i
+            ></a>
+          </div>
+          <button class="hamburger" id="hamburger" aria-label="เมนู">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- ===== PAGE HERO ===== -->
+    <header class="page-hero">
+      <div
+        class="page-hero-bg"
+        style="
+          background-image: url(&quot;https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=1400&q=80&quot;);
+        "
+      ></div>
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <div class="breadcrumb">
+          <a href="index.html">หน้าแรก</a>
+          <i class="fas fa-chevron-right" style="font-size: 0.65rem"></i>
+          <span>ติดต่อ</span>
+        </div>
+        <h1>ติดต่อเรา</h1>
+        <p>ยินดีรับทุกข้อความ ไม่ว่าจะเป็นการร่วมงานหรือแค่ทักทาย</p>
+      </div>
+    </header>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Contact Form -->
+          <div class="contact-form-box fade-up">
+            <h2>ส่งข้อความหาฉัน</h2>
+            <p>กรอกแบบฟอร์มด้านล่าง ฉันจะตอบกลับภายใน 1–2 วันทำการ</p>
+
+            <form class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">ชื่อ</label>
+                  <input
+                    type="text"
+                    id="fname"
+                    name="fname"
+                    placeholder="ชื่อของคุณ"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="lname">นามสกุล</label>
+                  <input
+                    type="text"
+                    id="lname"
+                    name="lname"
+                    placeholder="นามสกุล"
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email"
+                  >อีเมล <span style="color: var(--accent)">*</span></label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="your@email.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="subject">หัวข้อ</label>
+                <select id="subject" name="subject">
+                  <option value="">เลือกหัวข้อ...</option>
+                  <option>ร่วมงาน / สปอนเซอร์</option>
+                  <option>ถามเส้นทางท่องเที่ยว</option>
+                  <option>แนะนำสถานที่</option>
+                  <option>แบ่งปันประสบการณ์</option>
+                  <option>อื่นๆ</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message"
+                  >ข้อความ <span style="color: var(--accent)">*</span></label
+                >
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="เขียนข้อความของคุณที่นี่..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="submit-btn">
+                <i class="fas fa-paper-plane"></i>&nbsp; ส่งข้อความ
+              </button>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="contact-info-box fade-up">
+            <h3>ข้อมูลการติดต่อ</h3>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-text">
+                <h4>อีเมล</h4>
+                <p>hello@thiaopaidaukun.com</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fab fa-instagram"></i></div>
+              <div class="contact-text">
+                <h4>Instagram</h4>
+                <p>@thiaopaidaukun</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fab fa-line"></i></div>
+              <div class="contact-text">
+                <h4>LINE Official</h4>
+                <p>@thiaopaidaukun</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-text">
+                <h4>ฐานทัพหลัก</h4>
+                <p>
+                  เชียงใหม่, ประเทศไทย<br /><em
+                    style="font-size: 0.82rem; color: var(--text-light)"
+                    >(แต่มักจะอยู่ที่ไหนสักแห่งในโลก)</em
+                  >
+                </p>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="contact-social-wrap">
+              <h4>ติดตามบนโซเชียล</h4>
+              <div class="contact-social-icons">
+                <a href="#" class="c-social-link" aria-label="Instagram"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="#" class="c-social-link" aria-label="Facebook"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a href="#" class="c-social-link" aria-label="YouTube"
+                  ><i class="fab fa-youtube"></i
+                ></a>
+                <a href="#" class="c-social-link" aria-label="TikTok"
+                  ><i class="fab fa-tiktok"></i
+                ></a>
+                <a href="#" class="c-social-link" aria-label="Pinterest"
+                  ><i class="fab fa-pinterest-p"></i
+                ></a>
+              </div>
+            </div>
+
+            <!-- Collab note -->
+            <div
+              style="
+                margin-top: 2.5rem;
+                padding: 1.5rem;
+                background: var(--beige);
+                border-radius: var(--radius);
+                border-left: 4px solid var(--primary);
+              "
+            >
+              <h4 style="margin-bottom: 0.5rem; font-size: 0.95rem">
+                ร่วมงานกัน?
+              </h4>
+              <p
+                style="
+                  font-size: 0.85rem;
+                  color: var(--text-light);
+                  line-height: 1.75;
+                "
+              >
+                ฉันเปิดรับโปรเจกต์ด้านท่องเที่ยว ถ่ายภาพ และคอนเทนต์
+                ติดต่อมาได้เลยพร้อมรายละเอียด
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter-inner fade-up">
+          <div class="newsletter-icon"><i class="fas fa-paper-plane"></i></div>
+          <h2>รับข่าวสารการเดินทาง</h2>
+          <p>
+            สมัครรับจดหมายข่าวฟรี พร้อมเคล็ดลับการเดินทาง แนะนำที่พัก
+            และบทความใหม่ทุกสัปดาห์
+          </p>
+          <form class="newsletter-form" novalidate>
+            <input
+              type="email"
+              placeholder="กรอกอีเมลของคุณ..."
+              class="newsletter-input"
+              aria-label="อีเมล"
+            />
+            <button type="submit" class="newsletter-btn">สมัครเลย</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="footer-logo">✈ เที่ยวไปด้วยกัน</a>
+            <p>
+              บล็อกท่องเที่ยวที่แบ่งปันประสบการณ์จากใจถึงใจ
+              ไม่ว่าจะเป็นในประเทศไทยหรือทั่วทุกมุมโลก
+            </p>
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="Facebook"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="YouTube"
+                ><i class="fab fa-youtube"></i
+              ></a>
+              <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>หมวดหมู่</h4>
+            <ul>
+              <li><a href="blog.html">ไทย</a></li>
+              <li><a href="blog.html">เอเชีย</a></li>
+              <li><a href="blog.html">ยุโรป</a></li>
+              <li><a href="blog.html">อาหาร</a></li>
+              <li><a href="blog.html">ผจญภัย</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>เพจ</h4>
+            <ul>
+              <li><a href="index.html">หน้าแรก</a></li>
+              <li><a href="blog.html">บล็อก</a></li>
+              <li><a href="about.html">เกี่ยวกับ</a></li>
+              <li><a href="contact.html">ติดต่อ</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>ติดต่อเรา</h4>
+            <ul>
+              <li><i class="fas fa-envelope"></i> hello@thiaopaidaukun.com</li>
+              <li><i class="fab fa-instagram"></i> @thiaopaidaukun</li>
+              <li><i class="fab fa-line"></i> @thiaopaidaukun</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 เที่ยวไปด้วยกัน &middot; สงวนลิขสิทธิ์ &middot;
+            สร้างด้วย ❤ จากเชียงใหม่
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

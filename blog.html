@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>บล็อก | เที่ยวไปด้วยกัน</title>
+    <meta
+      name="description"
+      content="รวมบทความท่องเที่ยวทั้งหมด — ไทย เอเชีย ยุโรป อาหาร และผจญภัย"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&family=Noto+Sans+Thai:wght@300;400;500;600&family=Noto+Serif+Thai:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="blog-page">
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+          <span class="logo-plane">✈</span>
+          <span>เที่ยวไปด้วยกัน</span>
+        </a>
+        <div class="nav-menu" id="navMenu">
+          <a href="index.html" class="nav-link">หน้าแรก</a>
+          <a href="blog.html" class="nav-link active">บล็อก</a>
+          <a href="about.html" class="nav-link">เกี่ยวกับ</a>
+          <a href="contact.html" class="nav-link">ติดต่อ</a>
+        </div>
+        <div class="nav-actions">
+          <div class="search-bar">
+            <input
+              type="text"
+              placeholder="ค้นหา..."
+              class="search-input"
+              aria-label="ค้นหา"
+            />
+            <button class="search-btn" aria-label="ค้นหา">
+              <i class="fas fa-search"></i>
+            </button>
+          </div>
+          <div class="nav-social">
+            <a href="#" class="nav-social-link" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="nav-social-link" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="nav-social-link" aria-label="YouTube"
+              ><i class="fab fa-youtube"></i
+            ></a>
+          </div>
+          <button class="hamburger" id="hamburger" aria-label="เมนู">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- ===== PAGE HERO ===== -->
+    <header class="page-hero">
+      <div
+        class="page-hero-bg"
+        style="
+          background-image: url(&quot;https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=1400&q=80&quot;);
+        "
+      ></div>
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <div class="breadcrumb">
+          <a href="index.html">หน้าแรก</a>
+          <i class="fas fa-chevron-right" style="font-size: 0.65rem"></i>
+          <span>บล็อก</span>
+        </div>
+        <h1>บทความทั้งหมด</h1>
+        <p>เรื่องราวการเดินทางจากทั่วทุกมุมโลก</p>
+      </div>
+    </header>
+
+    <!-- ===== FILTER BAR ===== -->
+    <div class="blog-filter">
+      <div class="container">
+        <div class="blog-filter-wrap">
+          <div class="filter-tabs">
+            <button class="filter-tab active">ทั้งหมด</button>
+            <button class="filter-tab">ไทย</button>
+            <button class="filter-tab">เอเชีย</button>
+            <button class="filter-tab">ยุโรป</button>
+            <button class="filter-tab">อาหาร</button>
+            <button class="filter-tab">ผจญภัย</button>
+            <button class="filter-tab">ชายหาด</button>
+          </div>
+          <div class="sort-wrap">
+            <span>เรียงตาม</span>
+            <select aria-label="เรียงตาม">
+              <option>ล่าสุด</option>
+              <option>เก่าสุด</option>
+              <option>ยอดนิยม</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== POSTS GRID ===== -->
+    <main>
+      <div class="container">
+        <div class="posts-main-grid">
+          <article class="post-card fade-up">
+            <a href="post.html" class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1506665531195-3566af2b4dfa?w=600&q=80"
+                alt="เชียงใหม่"
+                loading="lazy"
+              />
+              <span class="card-cat">ไทย</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span><i class="far fa-calendar-alt"></i> 10 พ.ค. 2026</span>
+                <span><i class="far fa-clock"></i> 8 นาที</span>
+              </div>
+              <h3 class="card-title">
+                <a href="post.html"
+                  >เชียงใหม่ในฤดูหนาว: เมืองหมอกที่ซ่อนมนต์เสน่ห์ไว้มากมาย</a
+                >
+              </h3>
+              <p class="card-excerpt">
+                เมื่อลมหนาวพัดผ่าน
+                เชียงใหม่กลายเป็นเมืองที่มีเสน่ห์ที่สุดในประเทศไทย ดอกไม้บาน
+                อากาศเย็นสบาย และวัฒนธรรมล้านนาที่ยังคงสมบูรณ์งดงาม...
+              </p>
+              <a href="post.html" class="read-more"
+                >อ่านเพิ่มเติม <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+
+          <article class="post-card fade-up">
+            <a href="post.html" class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=600&q=80"
+                alt="บาหลี"
+                loading="lazy"
+              />
+              <span class="card-cat">เอเชีย</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span><i class="far fa-calendar-alt"></i> 28 เม.ย. 2026</span>
+                <span><i class="far fa-clock"></i> 10 นาที</span>
+              </div>
+              <h3 class="card-title">
+                <a href="post.html"
+                  >บาหลี: เกาะแห่งเทพเจ้าที่ทุกคนต้องมาสักครั้ง</a
+                >
+              </h3>
+              <p class="card-excerpt">
+                วัดกลางทุ่งนา เทอเรซข้าวสีเขียว และพระอาทิตย์ตกที่ Tanah Lot
+                ที่ทำให้หัวใจเต้นเร็วขึ้น...
+              </p>
+              <a href="post.html" class="read-more"
+                >อ่านเพิ่มเติม <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+
+          <article class="post-card fade-up">
+            <a href="post.html" class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?w=600&q=80"
+                alt="เวียดนาม"
+                loading="lazy"
+              />
+              <span class="card-cat">อาหาร</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span><i class="far fa-calendar-alt"></i> 15 เม.ย. 2026</span>
+                <span><i class="far fa-clock"></i> 6 นาที</span>
+              </div>
+              <h3 class="card-title">
+                <a href="post.html"
+                  >กินเส้นฟ้อในฮานอย: ประสบการณ์อาหารริมทางที่ไม่มีวันลืม</a
+                >
+              </h3>
+              <p class="card-excerpt">
+                ฟ้อบ๋วน บั๋นห์มี่ และกาแฟไข่ —
+                สามสิ่งที่ทำให้ฮานอยยืนหยัดในใจนักท่องเที่ยวทั่วโลก...
+              </p>
+              <a href="post.html" class="read-more"
+                >อ่านเพิ่มเติม <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+
+          <article class="post-card fade-up">
+            <a href="post.html" class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1548918901-9da41e8c20fe?w=600&q=80"
+                alt="กระบี่"
+                loading="lazy"
+              />
+              <span class="card-cat">ชายหาด</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span><i class="far fa-calendar-alt"></i> 2 เม.ย. 2026</span>
+                <span><i class="far fa-clock"></i> 7 นาที</span>
+              </div>
+              <h3 class="card-title">
+                <a href="post.html">กระบี่: ฟ้าน้ำทะเลสีมรกตที่ทำให้หลงรัก</a>
+              </h3>
+              <p class="card-excerpt">
+                หาดทรายขาว น้ำทะเลใส และหินปูนสูงตระหง่าน
+                ทำให้กระบี่เป็นสวรรค์ที่นักท่องเที่ยวทั่วโลกฝันถึง...
+              </p>
+              <a href="post.html" class="read-more"
+                >อ่านเพิ่มเติม <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+
+          <article class="post-card fade-up">
+            <a href="post.html" class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80"
+                alt="โตเกียว"
+                loading="lazy"
+              />
+              <span class="card-cat">เอเชีย</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span><i class="far fa-calendar-alt"></i> 20 มี.ค. 2026</span>
+                <span><i class="far fa-clock"></i> 12 นาที</span>
+              </div>
+              <h3 class="card-title">
+                <a href="post.html"
+                  >โตเกียว 7 วัน: เมืองที่ไม่เคยหลับ เต็มไปด้วยสีสัน</a
+                >
+              </h3>
+              <p class="card-excerpt">
+                ชินจุกุ ชิบุยะ อาซากุสะ และฟูจิซัง —
+                ทริปญี่ปุ่นที่ครบครันในเที่ยวเดียวไม่มีพัก...
+              </p>
+              <a href="post.html" class="read-more"
+                >อ่านเพิ่มเติม <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+
+          <article class="post-card fade-up">
+            <a href="post.html" class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1534430480872-3498386e7856?w=600&q=80"
+                alt="สิงคโปร์"
+                loading="lazy"
+              />
+              <span class="card-cat">เอเชีย</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span><i class="far fa-calendar-alt"></i> 5 มี.ค. 2026</span>
+                <span><i class="far fa-clock"></i> 9 นาที</span>
+              </div>
+              <h3 class="card-title">
+                <a href="post.html"
+                  >สิงคโปร์ 3 วัน 2 คืน: ประเทศเล็กๆ
+                  ที่เต็มไปด้วยเรื่องราวยิ่งใหญ่</a
+                >
+              </h3>
+              <p class="card-excerpt">
+                Marina Bay Sands, Gardens by the Bay, และ Hawker Center —
+                สิงคโปร์มอบประสบการณ์ที่ไม่เหมือนที่ไหน...
+              </p>
+              <a href="post.html" class="read-more"
+                >อ่านเพิ่มเติม <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+
+          <article class="post-card fade-up">
+            <a href="post.html" class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=600&q=80"
+                alt="ปารีส"
+                loading="lazy"
+              />
+              <span class="card-cat">ยุโรป</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span><i class="far fa-calendar-alt"></i> 18 ก.พ. 2026</span>
+                <span><i class="far fa-clock"></i> 11 นาที</span>
+              </div>
+              <h3 class="card-title">
+                <a href="post.html"
+                  >ปารีสในฤดูใบไม้ผลิ: เมืองแห่งความรักที่สวยงามที่สุดในโลก</a
+                >
+              </h3>
+              <p class="card-excerpt">
+                หอไอเฟล พิพิธภัณฑ์ลูฟวร์ และมาการงสีสดใส —
+                ปารีสที่รักทำให้ฉันอยากกลับไปทุกครั้ง...
+              </p>
+              <a href="post.html" class="read-more"
+                >อ่านเพิ่มเติม <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+
+          <article class="post-card fade-up">
+            <a href="post.html" class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80"
+                alt="เกาะสมุย"
+                loading="lazy"
+              />
+              <span class="card-cat">ชายหาด</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span><i class="far fa-calendar-alt"></i> 1 ก.พ. 2026</span>
+                <span><i class="far fa-clock"></i> 8 นาที</span>
+              </div>
+              <h3 class="card-title">
+                <a href="post.html">เกาะสมุย: ชายหาดในฝันที่ใกล้กว่าที่คิด</a>
+              </h3>
+              <p class="card-excerpt">
+                หาดเฉวง บ่อผุด และร้านอาหารริมทะเล —
+                สมุยเป็นที่หลบพักจากความวุ่นวายที่สมบูรณ์แบบที่สุด...
+              </p>
+              <a href="post.html" class="read-more"
+                >อ่านเพิ่มเติม <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+
+          <article class="post-card fade-up">
+            <a href="post.html" class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=600&q=80"
+                alt="ลาวนัง"
+                loading="lazy"
+              />
+              <span class="card-cat">ผจญภัย</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span><i class="far fa-calendar-alt"></i> 10 ม.ค. 2026</span>
+                <span><i class="far fa-clock"></i> 10 นาที</span>
+              </div>
+              <h3 class="card-title">
+                <a href="post.html"
+                  >เดินป่าในดอยอินทนนท์: ยอดเขาสูงสุดของไทยที่ซ่อนความงามไว้</a
+                >
+              </h3>
+              <p class="card-excerpt">
+                ดอกไม้ป่า นกหายาก และหมอกยามเช้า —
+                ดอยอินทนนท์คือสวรรค์ของนักเดินป่าที่แท้จริง...
+              </p>
+              <a href="post.html" class="read-more"
+                >อ่านเพิ่มเติม <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+        </div>
+        <!-- /posts-main-grid -->
+
+        <!-- Pagination -->
+        <nav class="pagination" aria-label="หน้า">
+          <a href="#" class="page-num active">1</a>
+          <a href="#" class="page-num">2</a>
+          <a href="#" class="page-num">3</a>
+          <a href="#" class="page-num"><i class="fas fa-chevron-right"></i></a>
+        </nav>
+      </div>
+    </main>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter-inner fade-up">
+          <div class="newsletter-icon"><i class="fas fa-paper-plane"></i></div>
+          <h2>รับข่าวสารการเดินทาง</h2>
+          <p>
+            สมัครรับจดหมายข่าวฟรี พร้อมเคล็ดลับการเดินทาง แนะนำที่พัก
+            และบทความใหม่ทุกสัปดาห์
+          </p>
+          <form class="newsletter-form" novalidate>
+            <input
+              type="email"
+              placeholder="กรอกอีเมลของคุณ..."
+              class="newsletter-input"
+              aria-label="อีเมล"
+            />
+            <button type="submit" class="newsletter-btn">สมัครเลย</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="footer-logo">✈ เที่ยวไปด้วยกัน</a>
+            <p>
+              บล็อกท่องเที่ยวที่แบ่งปันประสบการณ์จากใจถึงใจ
+              ไม่ว่าจะเป็นในประเทศไทยหรือทั่วทุกมุมโลก
+            </p>
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="Facebook"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="YouTube"
+                ><i class="fab fa-youtube"></i
+              ></a>
+              <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>หมวดหมู่</h4>
+            <ul>
+              <li><a href="blog.html">ไทย</a></li>
+              <li><a href="blog.html">เอเชีย</a></li>
+              <li><a href="blog.html">ยุโรป</a></li>
+              <li><a href="blog.html">อาหาร</a></li>
+              <li><a href="blog.html">ผจญภัย</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>เพจ</h4>
+            <ul>
+              <li><a href="index.html">หน้าแรก</a></li>
+              <li><a href="blog.html">บล็อก</a></li>
+              <li><a href="about.html">เกี่ยวกับ</a></li>
+              <li><a href="contact.html">ติดต่อ</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>ติดต่อเรา</h4>
+            <ul>
+              <li><i class="fas fa-envelope"></i> hello@thiaopaidaukun.com</li>
+              <li><i class="fab fa-instagram"></i> @thiaopaidaukun</li>
+              <li><i class="fab fa-line"></i> @thiaopaidaukun</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 เที่ยวไปด้วยกัน &middot; สงวนลิขสิทธิ์ &middot;
+            สร้างด้วย ❤ จากเชียงใหม่
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
